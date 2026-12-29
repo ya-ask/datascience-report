@@ -8,7 +8,7 @@
 .
 ├── analyze.py          # 分析コード
 ├── requirements.txt    # 必要なライブラリ
-├── README.md           # このファイル, 説明
+└── README.md           # このファイル, 説明
 ```
 
 ## データの準備
