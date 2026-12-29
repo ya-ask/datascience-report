@@ -6,9 +6,9 @@
  
 ```
 .
+├── README.md           # このファイル, 説明
 ├── analyze.py          # 分析コード
-├── requirements.txt    # 必要なライブラリ
-└── README.md           # このファイル, 説明
+└── requirements.txt    # 必要なライブラリ
 ```
 
 ## データの準備
