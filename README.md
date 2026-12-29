@@ -9,15 +9,21 @@
 ├── analyze.py          # 分析コード
 ├── requirements.txt    # 必要なライブラリ
 ├── README.md           # このファイル, 説明
-└── data/
-    ├── s12/            # 駅別乗降客数 (GeoJSON)
-    ├── n03/            # 行政区域 (GeoJSON)
-    └── mesh/           # 500mメッシュ人口 (txt、H08〜H14の7ファイル)
 ```
+
+## データの準備
  
+データは容量が大きいため、このリポジトリには含めていません。以下から入手し、zipを展開して各フォルダに置いてください。
+ 
+| 置き場所 | 入手元 | 選ぶもの |
+|---|---|---|
+| `data/s12/` | 国土数値情報「駅別乗降客数データ」 | 2024年度の乗降客数を含む版のGeoJSON(`S12-25_NumberOfPassengers.geojson`) |
+| `data/n03/` | 国土数値情報「行政区域データ」 | 2024年の関東地方のGeoJSON(`N03-20240101_53_prefecture.geojson`) |
+| `data/mesh/` | e-Stat「地図で見る統計(統計GIS)」の統計データダウンロード | 2020年国勢調査、500mメッシュ、人口及び世帯(`tblT001101H08.txt`〜`H14.txt`) |
+
 ## 実行方法
  
-リポジトリのフォルダ(`analyze.py` がある場所)で実行します。
+リポジトリのフォルダ(`analyze.py` と `requirements.txt`がある場所)で実行します。
  
 ```bash
 pip install -r requirements.txt
